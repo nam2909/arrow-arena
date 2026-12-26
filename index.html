@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>Arrow Arena</title>
+    <!-- The Playables SDK must load before any game code. -->
+    <script src="https://www.youtube.com/game_api/v1"></script>
+    <script type="module" crossorigin src="./assets/index-DjMkBKJv.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index--5oOv7yy.css">
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <button id="pause" aria-label="Pause" hidden><span></span><span></span></button>
+    <div id="paused" class="overlay" hidden>
+      <h2>Paused</h2>
+      <div class="row">
+        <button id="resume">Resume</button>
+        <button id="paused-change-mode">Change mode</button>
+      </div>
+    </div>
+    <div id="menu" class="overlay">
+      <h1>Arrow Arena</h1>
+      <h2>Battle · 15 bots, no respawns</h2>
+      <div class="row">
+        <button data-mode="battle" data-difficulty="Easy">Easy</button>
+        <button data-mode="battle" data-difficulty="Hard">Hard</button>
+        <button data-mode="battle" data-difficulty="Hell">Hell</button>
+      </div>
+      <h2>Endless · mixed bots, up to 15</h2>
+      <div class="row">
+        <button data-mode="endless" data-difficulty="Easy">Play Endless</button>
+      </div>
+    </div>
+    <div id="death" class="overlay" hidden>
+      <h2 id="death-title">You were eliminated</h2>
+      <p id="death-info"></p>
+      <div class="row">
+        <button id="respawn">Respawn</button>
+        <button id="change-mode">Change mode</button>
+      </div>
+    </div>
+    <div id="cards" class="overlay" hidden>
+      <h2>Level up — pick one</h2>
+      <div id="card-row"></div>
+    </div>
+  </body>
+</html>
